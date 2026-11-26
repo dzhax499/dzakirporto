@@ -294,6 +294,9 @@ header { background: rgba(244, 244, 244, .94); }
   .project[data-work-type="working"] .project-status::before { animation: none; }
 }
 .project[data-project="machine_monitoring"] .project-thumb { object-position: top; }
+.project[data-project="notif_countmoney"] .project-thumb { height: auto; object-fit: contain; background: #0e2028; }
+.notif-case .case-label { font-size: 11px; letter-spacing: 1.5px; }
+.case-figure--portrait { max-width: 440px; }
 .ocr-case .case-label { font-size: 11px; letter-spacing: 1.5px; }
 .chat-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 24px 0 40px; align-items: start; }
 .chat-shot { margin: 0; min-width: 0; }

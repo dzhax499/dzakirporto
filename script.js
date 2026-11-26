@@ -68,7 +68,7 @@
   }
 
   const cards = [...document.querySelectorAll('.project')];
-  const categories = { sudoku: 'game', tetris: 'game', turnbase: 'game', sidora: 'web', bloxantara: 'game', ocr_wa: 'automation', cashflow_telegram: 'automation', machine_monitoring: 'web' };
+  const categories = { sudoku: 'game', tetris: 'game', turnbase: 'game', sidora: 'web', bloxantara: 'game', ocr_wa: 'automation', cashflow_telegram: 'automation', notif_countmoney: 'automation', machine_monitoring: 'web' };
   cards.forEach(card => {
     const link = card.querySelector('.project-detail-link');
     card.dataset.category = categories[new URL(link.href).searchParams.get('id')];
