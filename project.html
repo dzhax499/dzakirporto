@@ -1,428 +1,542 @@
 <!DOCTYPE html>
-<html lang="id">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Detail Projek — Dzakir Tsabit</title>
-    <meta name="description" content="Dokumentasi lengkap projek web, game, dan otomasi yang dibangun oleh Dzakir Tsabit." />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Dzakir Tsabit — Developer Portfolio" />
-    <meta property="og:title" content="Detail Projek — Dzakir Tsabit" />
-    <meta property="og:description" content="Dokumentasi lengkap projek web, game, dan otomasi yang dibangun oleh Dzakir Tsabit." />
-    <meta property="og:image" content="https://dzakirtsabit.my.id/img/me/portrait-studio.jpg" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#f4f4f4" />
-    <link rel="icon" type="image/png" href="img/me/Dzakir-Tsabit-DZ-Logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="premium.css" />
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Projek: Dzakir Tsabit</title>
+  <meta name="description" content="Dokumentasi projek web, game, dan otomasi yang dibangun oleh Dzakir Tsabit." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dzakir Tsabit: Portofolio Developer" />
+  <meta property="og:title" content="Detail Projek: Dzakir Tsabit" />
+  <meta property="og:description" content="Dokumentasi projek web, game, dan otomasi yang dibangun oleh Dzakir Tsabit." />
+  <meta property="og:image" content="https://dzakirtsabit.my.id/img/me/portrait-studio.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#f3f2ee" />
+  <link rel="icon" type="image/png" href="img/me/Dzakir-Tsabit-DZ-Logo.png" />
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="premium.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-id="Langsung ke konten" data-en="Skip to content">Langsung ke konten</a>
 
-  </head>
-  <body>
-  <header>
-    <div class="container header-inner">
-      <a class="brand-link" href="./" aria-label="Dzakir Tsabit — Beranda"><img class="brand-logo" src="img/me/Dzakir-Tsabit-DZ-Logo.png" alt="Logo DZ" width="84" height="56" /><span class="brand-name">Dzakir Tsabit<span>DEVELOPER PORTFOLIO</span></span></a>
-      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span class="hamburger"></span></button>
-      <nav class="nav-menu" id="main-nav"><ul>
-        <li><a href="./#about" data-id="Tentang" data-en="About">Tentang</a></li>
-        <li><a href="./#projects" data-id="Projek" data-en="Projects">Projek</a></li>
-        <li><a href="./#connect" data-id="Terhubung" data-en="Connect">Terhubung</a></li>
-        <li class="lang-switch-container"><button class="lang-opt active" data-lang="id" aria-label="Bahasa Indonesia">ID</button><span>/</span><button class="lang-opt" data-lang="en" aria-label="English">EN</button></li>
-        <li><a href="./#contact" class="nav-highlight"><span data-id="Mari ngobrol" data-en="Let's talk">Mari ngobrol</span> ↗</a></li>
-      </ul></nav>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand-link" href="./" aria-label="Dzakir Tsabit, Beranda">
+        <img class="brand-logo" src="img/me/Dzakir-Tsabit-DZ-Logo.png" alt="Logo DZ" width="1536" height="1024" />
+        <span class="brand-name">Dzakir Tsabit</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="nav-menu" id="main-nav" aria-label="Navigasi utama">
+          <ul>
+            <li><a href="./#projects" data-id="Projek" data-en="Projects">Projek</a></li>
+            <li><a href="./#about" data-id="Profil" data-en="Profile">Profil</a></li>
+            <li><a href="./#contact" data-id="Kontak" data-en="Contact">Kontak</a></li>
+          </ul>
+          <div class="lang-switch-container" role="group" aria-label="Pilih bahasa">
+            <button type="button" class="lang-opt active" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" class="lang-opt" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+          </div>
+        </nav>
+
+        <div class="utility-bar">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Ganti tema gelap atau terang">
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2.5 12H5M19 12h2.5M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 14.7A8.5 8.5 0 0 1 9.3 3.8a8.5 8.5 0 1 0 10.9 10.9Z"/></svg>
+            <span class="theme-label" data-id="Gelap" data-en="Dark">Gelap</span>
+          </button>
+
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">
+            <span class="hamburger" aria-hidden="true"></span>
+            <span class="nav-toggle-label">Menu</span>
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
-    <main class="project-detail">
-      <div class="container">
-        <a class="back" href="./#projects" data-id="Kembali ke projek" data-en="Back to projects">Kembali ke projek</a>
-        <div class="meta">
-          <img id="pd-image" src="" alt="Project image" style="width:100%;height:380px;object-fit:cover;border-radius:10px;background:#222;margin-bottom:16px;" />
-          <h1 id="pd-title">Project Title</h1>
-          <div style="margin-bottom:12px;">
-            <a id="pd-source-btn" class="source-code-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none; text-decoration:none; padding:6px 12px; border-radius:12px; font-weight:bold; font-size:14px;">
-              &lt;/&gt; <span data-id="Lihat Source Code" data-en="View Source Code">Lihat Source Code</span>
-            </a>
-            <p id="pd-source-note" class="source-code-note" hidden></p>
-          </div>
-          <p id="pd-desc">Project description</p>
-          <div id="pd-tech" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;"></div>
+  <main id="main" class="project-detail">
+    <section class="editorial-band project-detail-band">
+      <div class="shell band-grid">
+        <aside class="band-spine" aria-hidden="true">
+          <span class="spine-index">DOC</span>
+          <span class="spine-word" data-id="DOKUMEN" data-en="CASE STUDY">DOKUMEN</span>
+        </aside>
 
-          <section id="pd-docs" style="margin-top:22px;">
-            <h2 id="pd-docs-title" style="margin-bottom:12px; padding-bottom:8px;" data-id="Dokumentasi" data-en="Documentation">Dokumentasi</h2>
-            <p id="pd-readme-info" style="display:none; font-size:0.9em; margin-bottom:15px; font-style:italic; padding:8px 12px; border-left:3px solid var(--accent); border-radius:4px;" data-id="* Isi dokumentasi di bawah ini ditampilkan langsung dari berkas README asli projek." data-en="* The documentation content below is displayed directly from the project's original README file."></p>
-            <div id="pd-doc-content"></div>
-          </section>
+        <div class="band-body detail-body">
+          <a class="back" href="./#projects" data-id="Kembali ke daftar projek" data-en="Back to projects">Kembali ke daftar projek</a>
+
+          <div id="pd-empty" class="doc-state" hidden aria-live="polite">
+            <strong id="pd-empty-title">Projek tidak ditemukan</strong>
+            <p id="pd-empty-desc">ID projek tidak terdaftar atau tautan belum lengkap.</p>
+            <a class="button button-primary" href="./#projects" data-id="Lihat semua 9 projek" data-en="View all 9 projects">Lihat semua 9 projek</a>
+          </div>
+
+          <div class="meta" id="pd-meta">
+            <img id="pd-image" src="img/project-placeholder.svg" alt="Pratinjau projek" width="1200" height="750" fetchpriority="high" />
+            <h1 id="pd-title">Memuat projek</h1>
+
+            <div class="detail-actions">
+              <a id="pd-source-btn" class="source-code-btn" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                <span aria-hidden="true">&lt;/&gt;</span>
+                <span id="pd-source-label" data-id="Buka Repositori" data-en="Open Repository">Buka Repositori</span>
+              </a>
+              <p id="pd-source-note" class="source-code-note" hidden></p>
+            </div>
+
+            <p id="pd-desc"></p>
+            <div id="pd-tech" class="detail-tech"></div>
+
+            <section id="pd-docs" aria-labelledby="pd-docs-title">
+              <h2 id="pd-docs-title" data-id="Dokumentasi" data-en="Documentation">Dokumentasi</h2>
+              <p id="pd-readme-info" class="readme-banner" hidden data-id="Dokumentasi di bawah dimuat langsung dari berkas README repositori projek." data-en="The documentation below is loaded directly from the project's repository README file.">Dokumentasi di bawah dimuat langsung dari berkas README repositori projek.</p>
+              <div id="pd-doc-content" aria-live="polite"></div>
+            </section>
+          </div>
         </div>
       </div>
-    </main>
+    </section>
+  </main>
 
-    <footer>
-      <div class="container">
-        <p data-id="&copy; 2026 Portofolio Dzakir Tsabit" data-en="&copy; 2026 Dzakir Tsabit Portfolio">&copy; 2026 Portofolio Dzakir Tsabit</p>
-      </div>
-    </footer>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© 2026 Dzakir Tsabit · Bandung</p>
+      <a class="back-top-link" href="#main" data-id="Kembali ke atas" data-en="Back to top">Kembali ke atas</a>
+    </div>
+  </footer>
 
-    <script>
-      const PROJECTS = {
-        notif_countmoney: {
-          title: 'notif-countMONEY — Bot Keuangan SeaBank',
-          title_en: 'notif-countMONEY — SeaBank Finance Bot',
-          image: 'img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png',
-          desc: 'Bot Telegram berbasis Node.js (TypeScript) dan SQLite yang mencatat transaksi SeaBank secara otomatis dari notifikasi HP Android (MacroDroid) dan email Gmail IMAP, dilengkapi ketik cepat tanpa slash, rekap harian tengah malam, tombol kontrol sumber, dan blur saldo dengan Telegram Spoiler.',
-          desc_en: 'A Node.js (TypeScript) and SQLite Telegram bot that tracks SeaBank transactions automatically from Android push notifications (MacroDroid) and Gmail IMAP, featuring slash-free quick-text entry, scheduled midnight daily recaps, inline source toggles, and Telegram Spoiler balance privacy.',
-          tech: ['Node.js', 'TypeScript', 'SQLite', 'grammY', 'ImapFlow', 'MacroDroid', 'Docker'],
-          github_repo: 'https://github.com/dzhax499/notif-countMONEY',
-          docs: `<div class="markdown-content notif-case">
-            <p class="case-label">PROYEK PRIBADI / OTOMASI / NOVEMBER 2026</p>
-            <h2>Catat mutasi SeaBank otomatis, pantau langsung dari Telegram.</h2>
-            <p><strong>notif-countMONEY</strong> dibuat agar pengeluaran dan pemasukan harian di SeaBank tercatat otomatis tanpa input manual berulang. Bot menangkap transaksi dari dua jalur sekaligus: push notification HP Android lewat webhook <strong>MacroDroid</strong> (termasuk nominal kecil di bawah Rp 100.000) dan polling email notifikasi SeaBank di <strong>Gmail IMAP</strong>, lalu menyimpannya permanen ke database SQLite bawaan Node.js.</p>
-            <h3>Dari push notification HP langsung ke bot Telegram</h3>
-            <p>Begitu notifikasi pembayaran QRIS atau transfer SeaBank muncul di HP Android, MacroDroid mengirim payload JSON ke endpoint <code>POST /webhook/macrodroid</code>. Parser mengekstrak nominal, jenis transaksi, serta nama merchant, memperbarui saldo di SQLite, dan mengirim notifikasi ringkas ke Telegram secara real-time.</p>
-            <figure class="case-figure case-figure--portrait"><a href="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" alt="Alur notifikasi push SeaBank di Android yang diteruskan MacroDroid menjadi pesan Telegram bot" loading="lazy" width="1080" height="1688" /></a><figcaption>01 / Push notification pembayaran QRIS SeaBank di Android otomatis tertangkap MacroDroid dan masuk ke chat Telegram. Klik gambar untuk memperbesar.</figcaption></figure>
-            <h3>Rekap harian, notifikasi otomatis &amp; ketik cepat</h3>
-            <p>Selain pencatatan otomatis, transaksi tunai atau catatan dadakan bisa langsung diketik tanpa slash (misal <code>-25k kopi</code>, <code>+5k gatau darimana</code>, hingga multi-baris sekaligus dalam satu chat). Perintah <code>/rekap</code> dan cron otomatis tiap pukul 00:00 WIB merangkum total pengeluaran, pemasukan, selisih, serta jumlah transaksi harian.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" alt="Screenshot Telegram menampilkan perintah /rekap, notifikasi uang keluar MacroDroid, dan input ketik cepat" loading="lazy" width="897" height="785" /></a><figcaption>02 / Output <code>/rekap</code>, notifikasi QRIS otomatis dari MacroDroid, dan pencatatan ketik cepat langsung di Telegram.</figcaption></figure>
-            <h3>Kontrol sumber notifikasi interaktif (<code>/sumber</code>)</h3>
-            <p>Melalui inline keyboard Telegram, pengguna dapat menyalakan atau mematikan jalur MacroDroid dan Gmail IMAP kapan saja tanpa menyentuh server. Saat keduanya aktif bersamaan, sistem menerapkan deduplikasi lintas sumber dalam jendela 5 menit agar transaksi yang sama tidak tercatat ganda.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/sumber-notif-otomatis.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/sumber-notif-otomatis.png" alt="Panel inline keyboard /sumber untuk mengaktifkan atau menonaktifkan MacroDroid dan Gmail IMAP" loading="lazy" width="882" height="507" /></a><figcaption>03 / Panel interaktif <code>/sumber</code> untuk memilih mode MacroDroid, Gmail IMAP, atau keduanya.</figcaption></figure>
-            <h3>Privasi saldo dengan Telegram Spoiler (<code>/saldo</code> &amp; <code>/riwayat</code>)</h3>
-            <p>Untuk menjaga privasi saat membuka chat di tempat umum atau mengambil screenshot, nominal saldo otomatis dibungkus dengan <em>Telegram Spoiler Entity</em> sehingga tampil ter-blur sampai pengguna mengetuknya.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/saldo,riwayat.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/saldo,riwayat.png" alt="Perintah /saldo dan /riwayat dengan nominal saldo tertutup efek blur spoiler Telegram" loading="lazy" width="872" height="682" /></a><figcaption>04 / Perintah <code>/saldo</code> dan <code>/riwayat</code> — nominal saldo otomatis ter-blur menggunakan Telegram Spoiler.</figcaption></figure>
-            <h3>Pemantauan status &amp; jadwal otomatis (<code>/status</code>)</h3>
-            <p>Perintah <code>/status</code> menampilkan kondisi webhook MacroDroid, koneksi Gmail IMAP, waktu sinkronisasi terakhir, jadwal cron rekap harian (<code>0 0 * * *</code> WIB), serta total transaksi yang tersimpan.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/status.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/status.png" alt="Output /status menampilkan status MacroDroid, Gmail IMAP, cron rekap harian, dan jumlah transaksi" loading="lazy" width="876" height="392" /></a><figcaption>05 / Output <code>/status</code> untuk mengecek kesehatan bot, webhook, dan jadwal rekap harian.</figcaption></figure>
-            <h3>Implementasi teknis</h3>
-            <ul><li>Dibangun dengan <strong>Node.js (v22.5+), TypeScript, grammY</strong>, dan database <strong>SQLite</strong> (<code>node:sqlite</code>) tanpa dependency native tambahan.</li><li>Parser khusus format email &amp; push notification SeaBank (Transfer Masuk/Keluar, QRIS, Bunga Harian, Top-Up E-Wallet) beserta <code>/simulasi</code> untuk menguji format pesan tanpa mengubah database.</li><li>Dukungan dual-source ingestion: <strong>Gmail IMAP</strong> (<code>imapflow</code> + <code>mailparser</code>) dengan timeout &amp; backoff, serta HTTP webhook <code>POST /webhook/macrodroid</code> (opsional <code>WEBHOOK_SECRET</code>) dan healthcheck <code>GET /health</code>.</li><li>Parser <strong>Ketik Cepat</strong> yang mendukung singkatan nominal (<code>k</code>, <code>rb</code>, <code>jt</code>), input multi-baris, serta koreksi transaksi lewat <code>/hapus &lt;id&gt;</code> yang mengembalikan saldo otomatis.</li><li>Keamanan akses berbasis whitelist <code>TELEGRAM_CHAT_ID</code>, efek spoiler otomatis pada saldo, konfigurasi <strong>Docker</strong>, dan cakupan unit test menggunakan <code>node:test</code>.</li></ul>
-          </div>`,
-          docs_en: `<div class="markdown-content notif-case">
-            <p class="case-label">PERSONAL PROJECT / AUTOMATION / NOVEMBER 2026</p>
-            <h2>Automatic SeaBank transaction tracking, right inside Telegram.</h2>
-            <p><strong>notif-countMONEY</strong> removes manual bookkeeping for everyday SeaBank spending and income. It ingests transactions from two automatic channels — Android push notifications via a <strong>MacroDroid</strong> webhook (covering small payments under Rp 100,000) and SeaBank email alerts via <strong>Gmail IMAP</strong> — and stores everything persistently in Node.js built-in SQLite.</p>
-            <h3>From Android push notification straight to Telegram</h3>
-            <p>As soon as a SeaBank QRIS or transfer notification arrives on Android, MacroDroid forwards a JSON payload to <code>POST /webhook/macrodroid</code>. The parser extracts the amount, transaction type, and merchant name, updates the SQLite balance, and pushes a concise real-time alert to Telegram.</p>
-            <figure class="case-figure case-figure--portrait"><a href="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" alt="Android SeaBank QRIS push notification forwarded via MacroDroid into the Telegram bot" loading="lazy" width="1080" height="1688" /></a><figcaption>01 / An Android SeaBank QRIS push notification captured by MacroDroid and delivered instantly to Telegram. Click to enlarge.</figcaption></figure>
-            <h3>Daily recap, automatic alerts &amp; quick-text entry</h3>
-            <p>Alongside automatic capture, cash or ad-hoc entries can be typed directly without slash commands (e.g. <code>-25k kopi</code>, <code>+5k gatau darimana</code>, or multi-line batches in a single message). The <code>/rekap</code> command and a scheduled midnight WIB cron job summarize daily spending, income, net difference, and transaction counts.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" alt="Telegram screenshot showing /rekap summary, MacroDroid outgoing QRIS alert, and quick-text manual entry" loading="lazy" width="897" height="785" /></a><figcaption>02 / Daily <code>/rekap</code> summary, automatic MacroDroid QRIS alert, and slash-free quick-text entry in Telegram.</figcaption></figure>
-            <h3>Interactive notification source controls (<code>/sumber</code>)</h3>
-            <p>An inline Telegram keyboard lets the owner toggle MacroDroid and Gmail IMAP on or off anytime without touching the server. When both sources are enabled, a 5-minute cross-source deduplication window prevents the same transaction from being recorded twice.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/sumber-notif-otomatis.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/sumber-notif-otomatis.png" alt="Inline keyboard /sumber panel toggling MacroDroid and Gmail IMAP sources" loading="lazy" width="882" height="507" /></a><figcaption>03 / Interactive <code>/sumber</code> panel to switch between MacroDroid, Gmail IMAP, or both.</figcaption></figure>
-            <h3>Balance privacy with Telegram Spoilers (<code>/saldo</code> &amp; <code>/riwayat</code>)</h3>
-            <p>To keep balances private when opening Telegram in public or taking screenshots, balance figures are automatically wrapped in <em>Telegram Spoiler Entities</em> so they remain blurred until tapped.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/saldo,riwayat.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/saldo,riwayat.png" alt="/saldo and /riwayat output with balance amounts hidden behind Telegram spoiler blur" loading="lazy" width="872" height="682" /></a><figcaption>04 / <code>/saldo</code> and <code>/riwayat</code> — current balances are automatically hidden behind Telegram Spoiler blur.</figcaption></figure>
-            <h3>System health &amp; recap schedule (<code>/status</code>)</h3>
-            <p>The <code>/status</code> command reports MacroDroid webhook availability, Gmail IMAP state, last sync timestamp, the daily recap cron schedule (<code>0 0 * * *</code> WIB), and total recorded transactions.</p>
-            <figure class="case-figure"><a href="img/projek/notif-countmoney/status.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/status.png" alt="/status output showing MacroDroid webhook, Gmail IMAP status, cron schedule, and stored transaction count" loading="lazy" width="876" height="392" /></a><figcaption>05 / <code>/status</code> output checking webhook state, Gmail sync, and daily recap schedule.</figcaption></figure>
-            <h3>Technical implementation</h3>
-            <ul><li>Built with <strong>Node.js (v22.5+), TypeScript, grammY</strong>, and built-in <strong>SQLite</strong> (<code>node:sqlite</code>) with zero native-addon build friction.</li><li>Dedicated SeaBank email &amp; push-notification parser (transfers, QRIS, daily interest, e-wallet top-ups) plus a safe <code>/simulasi</code> command to test parsing without mutating data.</li><li>Dual-source ingestion via <strong>Gmail IMAP</strong> (<code>imapflow</code> + <code>mailparser</code>) with timeouts/backoff and an HTTP webhook <code>POST /webhook/macrodroid</code> (optional <code>WEBHOOK_SECRET</code>) alongside <code>GET /health</code>.</li><li><strong>Quick-Text</strong> parser supporting Indonesian shorthand amounts (<code>k</code>, <code>rb</code>, <code>jt</code>), multi-line batch logging, and automatic balance rollback via <code>/hapus &lt;id&gt;</code>.</li><li>Owner-only access control via <code>TELEGRAM_CHAT_ID</code> allowlist, automatic Telegram spoiler entities on balance amounts, <strong>Docker</strong> deployment setup, and unit tests with <code>node:test</code>.</li></ul>
-          </div>`
-        },
-        machine_monitoring: {
-          title: 'Machine Monitoring Dashboard',
-          title_en: 'Machine Monitoring Dashboard',
-          image: 'img/projek/machine-monitoring/dashboard.png',
-          desc: 'Prototipe monitoring status dan durasi operasi mesin dengan riwayat pembacaan, pengingat perawatan, login email–OTP–PIN, dan ekspor laporan harian. Preview menggunakan data simulasi.',
-          desc_en: 'A machine status and runtime monitoring prototype with reading history, maintenance reminders, email–OTP–PIN login, and daily report exports. Preview uses simulated data.',
-          tech: ['Node.js', 'Fastify', 'PostgreSQL', 'Chart.js', 'Tailwind CSS'],
-          source_note: 'Source code proyek ini tidak dipublikasikan. Screenshot menampilkan antarmuka asli dengan data simulasi.',
-          source_note_en: 'This project\'s source code is not published. Screenshots show the original interface with simulated data.',
-          docs: `<div class="markdown-content machine-case">
-            <p>WORKING · MONITORING MESIN</p>
-            <p>Proyek masih dalam pengembangan dan belum selesai.</p>
-            <h2>Status mesin, riwayat, dan pengingat dalam satu tempat.</h2>
-            <p>Dashboard ini membantu pengguna membaca kondisi mesin, durasi operasional, dan pembacaan terbaru. Backend menggunakan Node.js, Fastify, dan PostgreSQL; antarmuka menggunakan Tailwind CSS dan Chart.js.</p>
-            <blockquote>Screenshot antarmuka diambil dari frontend asli dengan API fixture lokal dan data fiktif, berlabel SIMULASI PORTFOLIO. Screenshot laporan Excel ditambahkan dari file asli yang diberikan pemilik dan menampilkan Mesin Demo (simulasi). Tidak ada akses database operasional, pengiriman OTP, atau koneksi mesin fisik saat penyusunan dokumentasi ini.</blockquote>
-            <h3>Monitoring &amp; riwayat pembacaan</h3>
-            <p>Kartu ringkasan membedakan RUNNING, IDLE, OFF, dan NO_DATA. Grafik merangkum durasi tiap status, sementara tabel memperlihatkan waktu, nilai numerik, dan hasil klasifikasi. Nilai tanpa satuan tidak dilabeli sebagai arus atau energi karena karakteristik perangkat belum diverifikasi.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/status-history.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/status-history.png" alt="Status mesin, rekap harian, grafik durasi, dan tabel pembacaan dengan data simulasi" loading="lazy" width="1440" height="1200" /></a><figcaption>01 / Status dan riwayat — data simulasi. Klik gambar untuk memperbesar.</figcaption></figure>
-            <h3>Pengingat jam operasi &amp; komponen</h3>
-            <p>Pengguna dapat menentukan pesan dan ambang jam running. Pengingat menghitung waktu warming up dan loading work, bukan waktu mesin berhenti atau tanpa data. Tersedia pengingat komponen dan penandaan selesai; fitur ini bukan sistem inventaris stok.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/reminders.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/reminders.png" alt="Daftar dan form pengingat perawatan pada frontend asli" loading="lazy" width="1440" height="1200" /></a><figcaption>02 / Kelola pengingat dan form ambang jam operasi.</figcaption></figure>
-            <h3>Laporan harian</h3>
-            <p>Pemilihan periode dan format tersedia untuk Excel, PDF, CSV, dan TXT. Implementasi laporan memakai pembagian tanggal WIB dan pemotongan interval lintas tengah malam. Screenshot berikut memperlihatkan pilihan ekspor, bukan bukti pengujian unduhan pada backend live.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/export-options.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/export-options.png" alt="Dialog pemilihan periode dan format ekspor laporan mesin" loading="lazy" width="1440" height="1200" /></a><figcaption>03 / Pilihan ekspor laporan harian.</figcaption></figure>
-            <h3>Contoh hasil laporan Excel</h3>
-            <p>Laporan Mesin Demo menampilkan status beserta indikator warna, waktu dan tanggal mulai/selesai, serta durasi dalam detik dan format jam. Klik gambar untuk membaca tabel pada ukuran asli.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" alt="Laporan Excel Mesin Demo dengan status berwarna, waktu mulai dan selesai, serta durasi" loading="lazy" /></a><figcaption>04 / Screenshot laporan Excel (.xlsx) — Mesin Demo, 13 Oktober 2026.</figcaption></figure>
-            <h3>Akses email–OTP–PIN</h3>
-            <p>Source menyediakan alur login untuk email yang diberi akses, verifikasi OTP, dan PIN enam digit. Halaman masuk di bawah memakai alamat contoh; tidak ada email atau OTP sungguhan yang dikirim dalam pembuatan screenshot.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/login.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/login.png" alt="Halaman login Machine Monitoring dengan akun contoh" loading="lazy" width="1440" height="1200" /></a><figcaption>05 / Halaman login — akun contoh, bukan akun pengguna asli.</figcaption></figure>
-            <h3>Batas prototipe</h3>
-            <p>Integrasi fisik Kinco/M-IoT, satuan sensor, payload perangkat, serta kalibrasi threshold masih memerlukan verifikasi. Dokumentasi ini menunjukkan antarmuka dan fitur yang tersedia di source, bukan klaim sistem telah dipakai pada mesin produksi.</p>
-          </div>`,
-          docs_en: `<div class="markdown-content machine-case">
-            <p>WORKING · MACHINE MONITORING</p>
-            <p>This project is still in development and is not yet complete.</p>
-            <h2>Machine status, history, and reminders in one place.</h2>
-            <p>This dashboard helps users inspect machine conditions, operating durations, and recent readings. The backend uses Node.js, Fastify, and PostgreSQL; the frontend uses Tailwind CSS and Chart.js.</p>
-            <blockquote>Interface screenshots were captured from the original frontend using a local fixture API and fictional data, with a SIMULASI PORTFOLIO label. The Excel report screenshot was supplied by the owner and shows a simulated demo machine. No operational database, OTP email, or physical machine was accessed while preparing this documentation.</blockquote>
-            <h3>Monitoring &amp; reading history</h3>
-            <p>Summary cards distinguish RUNNING, IDLE, OFF, and NO_DATA. The chart summarizes duration per status, and the table shows timestamps, numeric values, and classifications. Values are not labeled as current or energy because device units remain unverified.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/status-history.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/status-history.png" alt="Machine status, daily summary, duration chart, and readings using simulated data" loading="lazy" width="1440" height="1200" /></a><figcaption>01 / Status and history — simulated data. Click to enlarge.</figcaption></figure>
-            <h3>Runtime &amp; component reminders</h3>
-            <p>Users can set a message and running-hours threshold. Reminders count warming-up and loading-work time, excluding stopped and no-data periods. Component reminders and completion tracking are available; this is not a stock inventory system.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/reminders.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/reminders.png" alt="Reminder list and maintenance reminder form in the original frontend" loading="lazy" width="1440" height="1200" /></a><figcaption>02 / Reminder management and runtime threshold form.</figcaption></figure>
-            <h3>Daily reports</h3>
-            <p>The interface offers period selection and Excel, PDF, CSV, and TXT formats. Report code groups dates in Western Indonesian Time and splits intervals across midnight. The screenshot shows export options, not a live-backend download test.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/export-options.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/export-options.png" alt="Machine report export dialog with period and format controls" loading="lazy" width="1440" height="1200" /></a><figcaption>03 / Daily report export options.</figcaption></figure>
-            <h3>Example Excel report output</h3>
-            <p>The demo machine report includes color-coded statuses, start/end dates and times, and durations in seconds and time format. Click the screenshot to read the table at its original size.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" alt="Demo machine Excel report with color-coded statuses, start and end times, and durations" loading="lazy" /></a><figcaption>04 / Excel report screenshot (.xlsx) — demo machine, 13 October 2026.</figcaption></figure>
-            <h3>Email–OTP–PIN access</h3>
-            <p>The source provides allowlisted-email login, OTP verification, and a six-digit PIN. The login screenshot uses an example address; no actual email or OTP was sent while preparing these screenshots.</p>
-            <figure class="case-figure"><a href="img/projek/machine-monitoring/login.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/login.png" alt="Machine Monitoring login page using an example account" loading="lazy" width="1440" height="1200" /></a><figcaption>05 / Login page — example account, not a real user account.</figcaption></figure>
-            <h3>Prototype limitations</h3>
-            <p>Physical Kinco/M-IoT integration, sensor units, device payloads, and threshold calibration still require verification. This case study presents the interface and source-code features, not a claim of deployment on production machinery.</p>
-          </div>`
-        },
-        cashflow_telegram: {
-          title: 'CashFlow Telegram Transaction Notifier',
-          title_en: 'CashFlow Telegram Transaction Notifier',
-          image: 'img/projek/cashflow-telegram/output-chat-tele.jpg',
-          desc: 'Proyek client: bot notifikasi pembayaran QRIS masuk dan pencairan saldo GoPay Merchant ke Telegram, dengan penyimpanan persisten, pencegahan duplikat, dan penanganan kegagalan pengiriman.',
-          desc_en: 'A client project that sends incoming QRIS payment and GoPay Merchant payout notifications to Telegram, with persistent storage, duplicate prevention, and delivery failure handling.',
-          tech: ['Python', 'Node.js', 'SQLite', 'Telegram Bot API', 'Docker'],
-          source_note: 'Source code dan kredensial client tidak dipublikasikan. Screenshot Telegram ditampilkan sebagai dokumentasi hasil proyek.',
-          source_note_en: 'Client source code and credentials are not published. The Telegram screenshot documents the project\'s output.',
-          docs: `<div class="markdown-content cashflow-case">
-            <p class="case-label">PROYEK CLIENT / OTOMASI / OKTOBER 2026</p>
-            <h2>Dari transaksi ke notifikasi.</h2>
-            <p>CashFlow membantu client memantau pembayaran QRIS masuk dan pencairan saldo melalui Telegram. Notifikasi menampilkan jenis transaksi, nominal, waktu WIB, status, dan referensi agar informasi lebih mudah dipantau dalam satu percakapan.</p>
-            <h3>Implementasi</h3>
-            <ul><li>Gateway Node.js sebagai penghubung sumber transaksi dan watcher Python untuk pemeriksaan berkala.</li><li>Normalisasi event, penyimpanan SQLite, dan antrean pengiriman persisten (outbox).</li><li>Deduplikasi berdasarkan identitas transaksi/event, bukan hanya kesamaan nominal.</li><li>Penanganan retry dan rate limit. Pengiriman dengan hasil tidak pasti ditahan untuk review, bukan langsung dikirim ulang.</li><li>Runner perintah Telegram terpisah dan konfigurasi deployment Docker Compose.</li></ul>
-            <h3>Hasil langsung di Telegram</h3>
-            <p>Screenshot asli di atas memperlihatkan notifikasi pembayaran QRIS masuk dan pencairan saldo di Telegram, lengkap dengan nominal, waktu transaksi WIB, status, dan referensi.</p>
-            <h3>Verifikasi &amp; batas cakupan</h3>
-            <p>Pada uji offline skenario normal dan kegagalan, menjalankan ulang masing-masing skenario menggunakan database yang sama menghasilkan nol pemanggilan sender tambahan. Bukti ini memeriksa deduplikasi di simulasi, bukan jaminan pengiriman exactly-once di jaringan nyata.</p>
-            <p>Integrasi yang ditampilkan berfokus pada pembayaran QRIS dan pencairan saldo. Refund dan transfer lain diuji sebagai skenario simulasi, bukan klaim fitur transaksi live.</p>
-          </div>`,
-          docs_en: `<div class="markdown-content cashflow-case">
-            <p class="case-label">CLIENT PROJECT / AUTOMATION / OCTOBER 2026</p>
-            <h2>From transactions to notifications.</h2>
-            <p>CashFlow helps a client monitor incoming QRIS payments and balance payouts through Telegram. Notifications include the transaction type, amount, time in Western Indonesian Time, status, and reference in one conversation.</p>
-            <h3>Implementation</h3>
-            <ul><li>A Node.js gateway connects the transaction source to a Python watcher that polls periodically.</li><li>Event normalization, SQLite persistence, and a persistent delivery outbox.</li><li>Deduplication based on transaction/event identities rather than amounts alone.</li><li>Retry and rate-limit handling. Ambiguous delivery outcomes are held for review instead of blindly retried.</li><li>A separate Telegram command runner and Docker Compose deployment configuration.</li></ul>
-            <h3>Actual Telegram output</h3>
-            <p>The original screenshot above shows incoming QRIS payment and balance payout notifications in Telegram, including amounts, transaction times in Western Indonesian Time, statuses, and references.</p>
-            <h3>Verification &amp; scope</h3>
-            <p>In offline tests of normal and failure scenarios, replaying each scenario against its existing database produced zero additional sender calls. This checks simulated deduplication; it does not guarantee exactly-once delivery over a real network.</p>
-            <p>The integration presented here focuses on QRIS payments and balance payouts. Refunds and other transfers are tested as simulated scenarios, not claimed live features.</p>
-          </div>`
-        },
-        sudoku: {
-          title: 'Permainan Sudoku Terminal',
-          image: 'img/projek/sudoku/Sudoku_Thumb.png',
-          desc: 'Program Sudoku berbasis terminal yang saya kerjakan untuk mata kuliah Dasar-Dasar Pemrograman. Fokusnya adalah pengolahan papan, validasi langkah, dan beberapa tingkat kesulitan.',
-          title_en: 'Terminal Sudoku Game',
-          desc_en: 'A terminal-based Sudoku program built for my Basic Programming course. It focuses on board management, move validation, and multiple difficulty levels.',
-          tech: ['C', 'CLI', 'Game Dev'],
-          github_readme: 'https://raw.githubusercontent.com/dzhax499/SudokuTUBESDDP/refs/heads/main/readme.md',
-          github_repo: 'https://github.com/dzhax499/SudokuTUBESDDP',
-          docs: '<p>Loading documentation from GitHub...</p>'
-        },
-        tetris: {
-          title: 'Game Tetris (C & Raylib)',
-          image: 'img/projek/tetris/image.png',
-          desc: 'Implementasi Tetris dengan C dan Raylib. Saya menangani logika giliran, bentuk balok, grid permainan, deteksi tabrakan, penghapusan baris, dan tampilan 2D.',
-          title_en: 'Tetris Game (C & Raylib)',
-          desc_en: 'A Tetris implementation built with C and Raylib. I worked on turn logic, pieces, the game grid, collision detection, line clearing, and 2D rendering.',
-          tech: ['C','Raylib','Game Dev'],
-          github_readme: 'https://raw.githubusercontent.com/dzhax499/TetrisGame-C4/main/README.md',
-          github_repo: 'https://github.com/dzhax499/TetrisGame-C4',
-          docs: '<p>Loading documentation from GitHub...</p>'
-        },
-        turnbase: {
-          title: 'Game Turn-Based',
-          image: 'img/projek/turnbase/image.png',
-          desc: 'Game turn-based berbasis Java yang saya gunakan untuk mempraktikkan pengelolaan giliran, aturan permainan, dan pemisahan logika dari tampilan.',
-          title_en: 'Turn-Based Game',
-          desc_en: 'A Java turn-based game used to practice turn management, game rules, and separating logic from presentation.',
-          tech: ['Java','Maven','Game Dev'],
-          github_readme: 'https://raw.githubusercontent.com/dzhax499/TurnBaseGameJava/refs/heads/main/README.md',
-          github_repo: 'https://github.com/dzhax499/TurnBaseGameJava',
-          docs: '<p>Loading documentation from GitHub...</p>'
-        },
-        webapp: {
-          title: 'Pengembangan Aplikasi Berbasis Website',
-          image: 'img/project-placeholder.svg',
-          desc: 'Web application using modern web technologies: responsive UI and backend functionality.',
-          title_en: 'Website Based Application Development',
-          desc_en: 'Web application using modern web technologies: responsive UI and backend functionality.',
-          tech: ['HTML/CSS','JavaScript','PHP','MySQL'],
-          docs: '<p>Documentation placeholder: features, deployment, API docs, database schema.</p>'
-        },
-        sidora: {
-          title: 'SiDoRa (Sistem Dokumen Dosen)',
-          image: 'img/projek/web-manajemen-dosen/sidora-web-manajemen.png',
-          desc: 'SiDoRa membantu dosen dan Tata Usaha mengunggah, mengelola, dan memantau dokumen administrasi dalam satu tempat.',
-          title_en: 'SiDoRa (Lecturer Document System)',
-          desc_en: 'SiDoRa helps lecturers and administrative staff upload, manage, and track academic documents in one place.',
-          tech: ['Web Development', 'System Management'],
-          github_readme: 'https://raw.githubusercontent.com/C1-Proyek3-Apk-Manajemen-Adm-Dosen/devOps/refs/heads/main/README.md',
-          github_repo: 'https://github.com/dzhax499/manajemen-dok-dosen/tree/develop',
-          docs: '<p>Memuat dokumentasi...</p>'
-        },
-        bloxantara: {
-          title: 'Bloxantara Defense',
-          image: 'img/projek/bloxantara/thumbnail.png',
-          desc: 'Game tower defense di Roblox. Pemain menempatkan unit pertahanan, mengatur sumber daya, dan menghadapi gelombang musuh yang terus meningkat.',
-          title_en: 'Bloxantara Defense',
-          desc_en: 'A Roblox tower defense game where players place defensive units, manage resources, and face increasingly difficult enemy waves.',
-          tech: ['Roblox Studio', 'LUA', 'Game Dev'],
-          github_repo: 'https://www.roblox.com/games/73622901744147/Bloxantara-Defense',
-          docs: '<p>Mainkan gamenya langsung di Roblox melalui link <a href="https://www.roblox.com/games/73622901744147/Bloxantara-Defense" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">di sini</a>.</p> <br> <h3>Gameplay Video:</h3> <div class="video-frame"><iframe src="https://www.youtube.com/embed/8E8EyRw6Uqs" title="Demo Roblox" allowfullscreen loading="lazy"></iframe></div>'
-        },
-        ocr_wa: {
-          title: 'OCR WhatsApp Donation Automation',
-          image: 'img/projek/ocr-wa/5.jpg',
-          desc: 'Otomasi pembacaan bukti transfer WhatsApp dengan PaddleOCR, pilihan program donasi, pengecekan duplikat, dan pencatatan data sambil menunggu konfirmasi mutasi bank.',
-          title_en: 'OCR WhatsApp Donation Automation',
-          desc_en: 'WhatsApp receipt automation with PaddleOCR, donation program selection, duplicate checks, and donation records pending bank transaction confirmation.',
-          tech: ['n8n', 'Python', 'FastAPI', 'PaddleOCR', 'WAHA', 'Supabase', 'Docker'],
-          source_note: 'Source code dan kredensial client tidak dipublikasikan. Screenshot WhatsApp ditampilkan sebagai dokumentasi hasil proyek.',
-          source_note_en: 'Client source code and credentials are not published. The WhatsApp screenshots document the project\'s output.',
-          docs: `<div class="markdown-content ocr-case">
-            <p class="case-label">OCR / WHATSAPP AUTOMATION / MARET 2026</p>
-            <h2>Dari bukti transfer ke pencatatan donasi.</h2>
-            <p>Sistem membaca gambar bukti transfer dari WhatsApp, mengekstrak data dengan PaddleOCR, lalu membantu pengguna melengkapi program donasi, nama, dan kode relawan melalui percakapan otomatis. n8n mengatur alur chat melalui WAHA, sementara layanan Python/FastAPI menangani OCR, validasi, dan penyimpanan di Supabase.</p>
-            <h3>Hasil percakapan WhatsApp asli</h3>
-            <p>Lima screenshot berikut adalah potongan scroll dari dua percakapan, bukan satu alur yang disambung. Gambar ditampilkan utuh; klik untuk membuka ukuran aslinya. Teks chat tetap dalam bahasa Indonesia.</p>
-            <h3>Alur A — Pemilihan program &amp; pencatatan</h3>
-            <p>Urutan file 3 → 4 → 5: kirim bukti, pilih program, isi kode relawan, lalu terima nomor order. Pesan terakhir menyatakan <strong>menunggu konfirmasi mutasi bank</strong>, bukan konfirmasi dana berhasil diterima.</p>
-            <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/3.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 3"><img src="img/projek/ocr-wa/3.jpg" alt="01 / Bukti transfer diterima, validasi dimulai, dan bot menawarkan pilihan program infak." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / Bukti transfer diterima, validasi dimulai, dan bot menawarkan pilihan program infak.</figcaption></figure>
-<figure class="chat-shot"><a href="img/projek/ocr-wa/4.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 4"><img src="img/projek/ocr-wa/4.jpg" alt="02 / Daftar program dilanjutkan; pengguna memilih program dengan membalas angka." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / Daftar program dilanjutkan; pengguna memilih program dengan membalas angka.</figcaption></figure>
-<figure class="chat-shot"><a href="img/projek/ocr-wa/5.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 5"><img src="img/projek/ocr-wa/5.jpg" alt="03 / Kode relawan diisi. Donasi tercatat dengan Order ID dan menunggu konfirmasi mutasi bank." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>03 / Kode relawan diisi. Donasi tercatat dengan Order ID dan menunggu konfirmasi mutasi bank.</figcaption></figure></div>
-            <h3>Alur B — Penanganan donasi duplikat</h3>
-            <p>Urutan file 1 → 2: program dan nama diberikan melalui caption, kode relawan dilengkapi, lalu bot memberi tahu bahwa donasi sudah tercatat.</p>
-            <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 1"><img src="img/projek/ocr-wa/1.jpg" alt="01 / Caption mencantumkan program dan nama; bot meminta kode NIA relawan." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / Caption mencantumkan program dan nama; bot meminta kode NIA relawan.</figcaption></figure>
-<figure class="chat-shot"><a href="img/projek/ocr-wa/2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 2"><img src="img/projek/ocr-wa/2.jpg" alt="02 / Bot mendeteksi donasi yang sudah tercatat dan menampilkan nomor order sebelumnya." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / Bot mendeteksi donasi yang sudah tercatat dan menampilkan nomor order sebelumnya.</figcaption></figure></div>
-            <h3>Bagian yang diimplementasikan</h3>
-            <ul><li>Ekstraksi teks bukti transfer dengan PaddleOCR dan pemrosesan gambar dengan OpenCV.</li><li>Parsing caption untuk nama dan jenis donasi, validasi data, serta jalur review manual saat diperlukan.</li><li>Menu program donasi dan pengumpulan kode relawan dalam alur percakapan n8n.</li><li>Pencatatan donasi dan pemeriksaan duplikat di Supabase.</li><li>Jalur pencocokan mutasi bank melalui Moota serta integrasi API platform donasi di source proyek.</li><li>Orkestrasi layanan WAHA, n8n, dan OCR API menggunakan Docker Compose.</li></ul>
-            <h3>Workflow otomasi</h3>
-            <figure class="case-figure"><a href="img/projek/ocr-wa/full-workflow.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/ocr-wa/full-workflow.png" alt="Workflow n8n untuk pemrosesan bukti transfer dan percakapan WhatsApp" loading="lazy" /></a><figcaption>Workflow proyek. Klik untuk melihat detail node pada ukuran asli.</figcaption></figure>
-            <h3>Catatan hasil</h3>
-            <p>Screenshot menunjukkan alur input, pemilihan program, status menunggu konfirmasi, dan respons duplikat. Fitur integrasi dirangkum dari source dan dokumentasi lokal; pemeriksaan portfolio ini tidak menjalankan layanan live, mengakses database, atau mengirim pesan WhatsApp.</p>
-          </div>`,
-          docs_en: `<div class="markdown-content ocr-case">
-            <p class="case-label">OCR / WHATSAPP AUTOMATION / MARCH 2026</p>
-            <h2>From transfer receipts to donation records.</h2>
-            <p>The system reads receipt images sent through WhatsApp, extracts data with PaddleOCR, and helps users complete their donation program, name, and volunteer code through an automated conversation. n8n manages chat flow through WAHA, while a Python/FastAPI service handles OCR, validation, and Supabase persistence.</p>
-            <h3>Original WhatsApp conversations</h3>
-            <p>These five screenshots are scroll captures from two separate conversations, not a single stitched sequence. Images are shown uncropped; click to open the originals. The original chat text is in Indonesian.</p>
-            <h3>Flow A — Program selection &amp; recording</h3>
-            <p>Files 3 → 4 → 5: submit a receipt, choose a program, enter a volunteer code, and receive an order reference. The final message says <strong>awaiting bank transaction confirmation</strong>, not that funds have been confirmed received.</p>
-            <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/3.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 3"><img src="img/projek/ocr-wa/3.jpg" alt="01 / The receipt is received, validation starts, and the bot offers donation programs." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / The receipt is received, validation starts, and the bot offers donation programs.</figcaption></figure>
-<figure class="chat-shot"><a href="img/projek/ocr-wa/4.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 4"><img src="img/projek/ocr-wa/4.jpg" alt="02 / The program list continues; the user selects a program by replying with its number." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / The program list continues; the user selects a program by replying with its number.</figcaption></figure>
-<figure class="chat-shot"><a href="img/projek/ocr-wa/5.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 5"><img src="img/projek/ocr-wa/5.jpg" alt="03 / The volunteer code is entered. A donation order is recorded, pending bank confirmation." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>03 / The volunteer code is entered. A donation order is recorded, pending bank confirmation.</figcaption></figure></div>
-            <h3>Flow B — Duplicate donation handling</h3>
-            <p>Files 1 → 2: the caption supplies the program and name, the volunteer code is entered, and the bot reports that the donation was already recorded.</p>
-            <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 1"><img src="img/projek/ocr-wa/1.jpg" alt="01 / The caption includes the program and donor name; the bot asks for a volunteer code." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / The caption includes the program and donor name; the bot asks for a volunteer code.</figcaption></figure>
-<figure class="chat-shot"><a href="img/projek/ocr-wa/2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 2"><img src="img/projek/ocr-wa/2.jpg" alt="02 / The bot detects an existing donation and returns the previous order reference." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / The bot detects an existing donation and returns the previous order reference.</figcaption></figure></div>
-            <h3>Implemented components</h3>
-            <ul><li>Receipt text extraction with PaddleOCR and image processing with OpenCV.</li><li>Caption parsing for names and donation types, data validation, and manual-review paths where needed.</li><li>Donation program selection and volunteer code collection in the n8n conversation flow.</li><li>Donation persistence and duplicate checks in Supabase.</li><li>Moota bank-transaction matching and donation-platform API integration paths in the project source.</li><li>Docker Compose orchestration for WAHA, n8n, and the OCR API.</li></ul>
-            <h3>Automation workflow</h3>
-            <figure class="case-figure"><a href="img/projek/ocr-wa/full-workflow.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/ocr-wa/full-workflow.png" alt="n8n workflow for receipt processing and WhatsApp conversations" loading="lazy" /></a><figcaption>Project workflow. Click to inspect the nodes at original size.</figcaption></figure>
-            <h3>Evidence notes</h3>
-            <p>The screenshots show input handling, program selection, pending confirmation, and duplicate responses. Integration features are summarized from local source code and documentation; this portfolio review did not run live services, access databases, or send WhatsApp messages.</p>
-          </div>`
-        }
-      };
-
-      function fallbackImage(imgEl) {
-        imgEl.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(
-          '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">' +
-          '<rect width="100%" height="100%" fill="#222"/>' +
-          '<text x="50%" y="50%" fill="#888" font-family="Arial,Helvetica,sans-serif" font-size="24" text-anchor="middle" dominant-baseline="middle">Image Not Available</text>' +
-          '</svg>'
-        );
+  <script src="script.js"></script>
+  <script>
+    const PROJECTS = {
+      notif_countmoney: {
+        title: 'notif-countMONEY: Bot Keuangan SeaBank',
+        title_en: 'notif-countMONEY: SeaBank Finance Bot',
+        image: 'img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png',
+        image_w: 897,
+        image_h: 785,
+        desc: 'Bot Telegram berbasis Node.js (TypeScript) dan SQLite yang mencatat transaksi SeaBank otomatis dari notifikasi HP Android (MacroDroid) dan email Gmail IMAP, dilengkapi ketik cepat tanpa slash, rekap harian tengah malam, tombol kontrol sumber, dan blur saldo.',
+        desc_en: 'A Node.js (TypeScript) and SQLite Telegram bot that tracks SeaBank transactions automatically from Android push notifications (MacroDroid) and Gmail IMAP, featuring slash-free quick-text entry, scheduled midnight daily recaps, inline source toggles, and Telegram Spoiler balance privacy.',
+        tech: ['Node.js', 'TypeScript', 'SQLite', 'grammY', 'ImapFlow', 'MacroDroid', 'Docker'],
+        github_repo: 'https://github.com/dzhax499/notif-countMONEY',
+        docs: `<div class="markdown-content notif-case">
+          <p class="case-label">PROYEK PRIBADI / OTOMASI / NOVEMBER 2026</p>
+          <h2>Catat mutasi SeaBank otomatis, pantau langsung dari Telegram.</h2>
+          <p><strong>notif-countMONEY</strong> dibuat agar pengeluaran dan pemasukan harian di SeaBank tercatat otomatis tanpa input manual berulang. Bot menangkap transaksi dari dua jalur sekaligus: push notification HP Android lewat webhook <strong>MacroDroid</strong> (termasuk nominal kecil di bawah Rp 100.000) dan polling email notifikasi SeaBank di <strong>Gmail IMAP</strong>, lalu menyimpannya permanen ke database SQLite bawaan Node.js.</p>
+          <h3>Dari push notification HP langsung ke bot Telegram</h3>
+          <p>Begitu notifikasi pembayaran QRIS atau transfer SeaBank muncul di HP Android, MacroDroid mengirim payload JSON ke endpoint <code>POST /webhook/macrodroid</code>. Parser mengekstrak nominal, jenis transaksi, serta nama merchant, memperbarui saldo di SQLite, dan mengirim notifikasi ringkas ke Telegram secara real-time.</p>
+          <figure class="case-figure case-figure--portrait"><a href="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" alt="Alur notifikasi push SeaBank di Android yang diteruskan MacroDroid menjadi pesan Telegram bot" loading="lazy" width="1080" height="1688" /></a><figcaption>01 / Push notification pembayaran QRIS SeaBank di Android otomatis tertangkap MacroDroid dan masuk ke chat Telegram. Klik gambar untuk memperbesar.</figcaption></figure>
+          <h3>Rekap harian, notifikasi otomatis, dan ketik cepat</h3>
+          <p>Selain pencatatan otomatis, transaksi tunai atau catatan dadakan bisa langsung diketik tanpa slash (misal <code>-25k kopi</code>, <code>+5k gatau darimana</code>, hingga multi-baris sekaligus dalam satu chat). Perintah <code>/rekap</code> dan cron otomatis tiap pukul 00:00 WIB merangkum total pengeluaran, pemasukan, selisih, serta jumlah transaksi harian.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" alt="Screenshot Telegram menampilkan perintah /rekap, notifikasi uang keluar MacroDroid, dan input ketik cepat" loading="lazy" width="897" height="785" /></a><figcaption>02 / Output <code>/rekap</code>, notifikasi QRIS otomatis dari MacroDroid, dan pencatatan ketik cepat langsung di Telegram.</figcaption></figure>
+          <h3>Kontrol sumber notifikasi interaktif (<code>/sumber</code>)</h3>
+          <p>Melalui inline keyboard Telegram, pengguna dapat menyalakan atau mematikan jalur MacroDroid dan Gmail IMAP kapan saja tanpa menyentuh server. Saat keduanya aktif bersamaan, sistem menerapkan deduplikasi lintas sumber dalam jendela 5 menit agar transaksi yang sama tidak tercatat ganda.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/sumber-notif-otomatis.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/sumber-notif-otomatis.png" alt="Panel inline keyboard /sumber untuk mengaktifkan atau menonaktifkan MacroDroid dan Gmail IMAP" loading="lazy" width="882" height="507" /></a><figcaption>03 / Panel interaktif <code>/sumber</code> untuk memilih mode MacroDroid, Gmail IMAP, atau keduanya.</figcaption></figure>
+          <h3>Privasi saldo dengan Telegram Spoiler (<code>/saldo</code> &amp; <code>/riwayat</code>)</h3>
+          <p>Untuk menjaga privasi saat membuka chat di tempat umum atau mengambil screenshot, nominal saldo otomatis dibungkus dengan <em>Telegram Spoiler Entity</em> sehingga tampil ter-blur sampai pengguna mengetuknya.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/saldo,riwayat.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/saldo,riwayat.png" alt="Perintah /saldo dan /riwayat dengan nominal saldo tertutup efek blur spoiler Telegram" loading="lazy" width="872" height="682" /></a><figcaption>04 / Perintah <code>/saldo</code> dan <code>/riwayat</code>: nominal saldo otomatis ter-blur menggunakan Telegram Spoiler.</figcaption></figure>
+          <h3>Pemantauan status dan jadwal otomatis (<code>/status</code>)</h3>
+          <p>Perintah <code>/status</code> menampilkan kondisi webhook MacroDroid, koneksi Gmail IMAP, waktu sinkronisasi terakhir, jadwal cron rekap harian (<code>0 0 * * *</code> WIB), serta total transaksi yang tersimpan.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/status.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/status.png" alt="Output /status menampilkan status MacroDroid, Gmail IMAP, cron rekap harian, dan jumlah transaksi" loading="lazy" width="876" height="392" /></a><figcaption>05 / Output <code>/status</code> untuk mengecek kesehatan bot, webhook, dan jadwal rekap harian.</figcaption></figure>
+          <h3>Implementasi teknis</h3>
+          <ul><li>Dibangun dengan <strong>Node.js (v22.5+), TypeScript, grammY</strong>, dan database <strong>SQLite</strong> (<code>node:sqlite</code>) tanpa dependency native tambahan.</li><li>Parser khusus format email dan push notification SeaBank (Transfer Masuk/Keluar, QRIS, Bunga Harian, Top-Up E-Wallet) beserta <code>/simulasi</code> untuk menguji format pesan tanpa mengubah database.</li><li>Dukungan dual-source ingestion: <strong>Gmail IMAP</strong> (<code>imapflow</code> + <code>mailparser</code>) dengan timeout dan backoff, serta HTTP webhook <code>POST /webhook/macrodroid</code> (opsional <code>WEBHOOK_SECRET</code>) dan healthcheck <code>GET /health</code>.</li><li>Parser <strong>Ketik Cepat</strong> yang mendukung singkatan nominal (<code>k</code>, <code>rb</code>, <code>jt</code>), input multi-baris, serta koreksi transaksi lewat <code>/hapus &lt;id&gt;</code> yang mengembalikan saldo otomatis.</li><li>Keamanan akses berbasis whitelist <code>TELEGRAM_CHAT_ID</code>, efek spoiler otomatis pada saldo, konfigurasi <strong>Docker</strong>, dan cakupan unit test menggunakan <code>node:test</code>.</li></ul>
+        </div>`,
+        docs_en: `<div class="markdown-content notif-case">
+          <p class="case-label">PERSONAL PROJECT / AUTOMATION / NOVEMBER 2026</p>
+          <h2>Automatic SeaBank transaction tracking, right inside Telegram.</h2>
+          <p><strong>notif-countMONEY</strong> removes manual bookkeeping for everyday SeaBank spending and income. It ingests transactions from two automatic channels: Android push notifications via a <strong>MacroDroid</strong> webhook (covering small payments under Rp 100,000) and SeaBank email alerts via <strong>Gmail IMAP</strong>, storing everything persistently in Node.js built-in SQLite.</p>
+          <h3>From Android push notification straight to Telegram</h3>
+          <p>As soon as a SeaBank QRIS or transfer notification arrives on Android, MacroDroid forwards a JSON payload to <code>POST /webhook/macrodroid</code>. The parser extracts the amount, transaction type, and merchant name, updates the SQLite balance, and pushes a concise real-time alert to Telegram.</p>
+          <figure class="case-figure case-figure--portrait"><a href="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/notif-hp-yg-masuk-ke-bot-tele.png" alt="Android SeaBank QRIS push notification forwarded via MacroDroid into the Telegram bot" loading="lazy" width="1080" height="1688" /></a><figcaption>01 / An Android SeaBank QRIS push notification captured by MacroDroid and delivered to Telegram. Click to enlarge.</figcaption></figure>
+          <h3>Daily recap, automatic alerts, and quick-text entry</h3>
+          <p>Alongside automatic capture, cash or ad-hoc entries can be typed directly without slash commands (e.g. <code>-25k kopi</code>, <code>+5k gatau darimana</code>, or multi-line batches in a single message). The <code>/rekap</code> command and a scheduled midnight WIB cron job summarize daily spending, income, net difference, and transaction counts.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/rekap,notif-keluar-otomatis,manual-input.png" alt="Telegram screenshot showing /rekap summary, MacroDroid outgoing QRIS alert, and quick-text manual entry" loading="lazy" width="897" height="785" /></a><figcaption>02 / Daily <code>/rekap</code> summary, automatic MacroDroid QRIS alert, and slash-free quick-text entry in Telegram.</figcaption></figure>
+          <h3>Interactive notification source controls (<code>/sumber</code>)</h3>
+          <p>An inline Telegram keyboard lets the owner toggle MacroDroid and Gmail IMAP on or off anytime without touching the server. When both sources are enabled, a 5-minute cross-source deduplication window prevents the same transaction from being recorded twice.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/sumber-notif-otomatis.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/sumber-notif-otomatis.png" alt="Inline keyboard /sumber panel toggling MacroDroid and Gmail IMAP sources" loading="lazy" width="882" height="507" /></a><figcaption>03 / Interactive <code>/sumber</code> panel to switch between MacroDroid, Gmail IMAP, or both.</figcaption></figure>
+          <h3>Balance privacy with Telegram Spoilers (<code>/saldo</code> &amp; <code>/riwayat</code>)</h3>
+          <p>To keep balances private when opening Telegram in public or taking screenshots, balance figures are automatically wrapped in <em>Telegram Spoiler Entities</em> so they remain blurred until tapped.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/saldo,riwayat.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/saldo,riwayat.png" alt="/saldo and /riwayat output with balance amounts hidden behind Telegram spoiler blur" loading="lazy" width="872" height="682" /></a><figcaption>04 / <code>/saldo</code> and <code>/riwayat</code>: current balances are automatically hidden behind Telegram Spoiler blur.</figcaption></figure>
+          <h3>System health and recap schedule (<code>/status</code>)</h3>
+          <p>The <code>/status</code> command reports MacroDroid webhook availability, Gmail IMAP state, last sync timestamp, the daily recap cron schedule (<code>0 0 * * *</code> WIB), and total recorded transactions.</p>
+          <figure class="case-figure"><a href="img/projek/notif-countmoney/status.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/notif-countmoney/status.png" alt="/status output showing MacroDroid webhook, Gmail IMAP status, cron schedule, and stored transaction count" loading="lazy" width="876" height="392" /></a><figcaption>05 / <code>/status</code> output checking webhook state, Gmail sync, and daily recap schedule.</figcaption></figure>
+          <h3>Technical implementation</h3>
+          <ul><li>Built with <strong>Node.js (v22.5+), TypeScript, grammY</strong>, and built-in <strong>SQLite</strong> (<code>node:sqlite</code>) with zero native-addon build dependencies.</li><li>Dedicated SeaBank email and push-notification parser (transfers, QRIS, daily interest, e-wallet top-ups) plus a safe <code>/simulasi</code> command to test parsing without mutating data.</li><li>Dual-source ingestion via <strong>Gmail IMAP</strong> (<code>imapflow</code> + <code>mailparser</code>) with timeouts/backoff and an HTTP webhook <code>POST /webhook/macrodroid</code> (optional <code>WEBHOOK_SECRET</code>) alongside <code>GET /health</code>.</li><li><strong>Quick-Text</strong> parser supporting Indonesian shorthand amounts (<code>k</code>, <code>rb</code>, <code>jt</code>), multi-line batch logging, and automatic balance rollback via <code>/hapus &lt;id&gt;</code>.</li><li>Owner-only access control via <code>TELEGRAM_CHAT_ID</code> allowlist, automatic Telegram spoiler entities on balance amounts, <strong>Docker</strong> deployment setup, and unit tests with <code>node:test</code>.</li></ul>
+        </div>`
+      },
+      machine_monitoring: {
+        title: 'Machine Monitoring Dashboard',
+        title_en: 'Machine Monitoring Dashboard',
+        image: 'img/projek/machine-monitoring/dashboard.png',
+        image_w: 1440,
+        image_h: 1200,
+        desc: 'Prototipe monitoring status dan durasi operasi mesin dengan riwayat pembacaan, pengingat perawatan, login email, OTP, dan PIN, serta ekspor laporan harian. Preview menggunakan data simulasi.',
+        desc_en: 'A machine status and runtime monitoring prototype with reading history, maintenance reminders, email, OTP, and PIN login, plus daily report exports. Preview uses simulated data.',
+        tech: ['Node.js', 'Fastify', 'PostgreSQL', 'Chart.js', 'Tailwind CSS'],
+        source_note: 'Source code proyek ini tidak dipublikasikan. Screenshot menampilkan antarmuka asli dengan data simulasi.',
+        source_note_en: "This project's source code is not published. Screenshots show the original interface with simulated data.",
+        docs: `<div class="markdown-content machine-case">
+          <p class="case-label">SEDANG DIKERJAKAN / MONITORING MESIN</p>
+          <p>Proyek masih dalam pengembangan dan belum selesai.</p>
+          <h2>Status mesin, riwayat, dan pengingat dalam satu tempat.</h2>
+          <p>Dashboard ini membantu pengguna membaca kondisi mesin, durasi operasional, dan pembacaan terbaru. Backend menggunakan Node.js, Fastify, dan PostgreSQL; antarmuka menggunakan Tailwind CSS dan Chart.js.</p>
+          <blockquote>Screenshot antarmuka diambil dari frontend asli dengan API fixture lokal dan data fiktif, berlabel SIMULASI PORTFOLIO. Screenshot laporan Excel ditambahkan dari file asli yang diberikan pemilik dan menampilkan Mesin Demo (simulasi). Tidak ada akses database operasional, pengiriman OTP, atau koneksi mesin fisik saat penyusunan dokumentasi ini.</blockquote>
+          <h3>Monitoring dan riwayat pembacaan</h3>
+          <p>Kartu ringkasan membedakan RUNNING, IDLE, OFF, dan NO_DATA. Grafik merangkum durasi tiap status, sementara tabel memperlihatkan waktu, nilai numerik, dan hasil klasifikasi. Nilai tanpa satuan tidak dilabeli sebagai arus atau energi karena karakteristik perangkat belum diverifikasi.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/status-history.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/status-history.png" alt="Status mesin, rekap harian, grafik durasi, dan tabel pembacaan dengan data simulasi" loading="lazy" width="1440" height="1200" /></a><figcaption>01 / Status dan riwayat (data simulasi). Klik gambar untuk memperbesar.</figcaption></figure>
+          <h3>Pengingat jam operasi dan komponen</h3>
+          <p>Pengguna dapat menentukan pesan dan ambang jam running. Pengingat menghitung waktu warming up dan loading work, bukan waktu mesin berhenti atau tanpa data. Tersedia pengingat komponen dan penandaan selesai; fitur ini bukan sistem inventaris stok.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/reminders.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/reminders.png" alt="Daftar dan form pengingat perawatan pada frontend asli" loading="lazy" width="1440" height="1200" /></a><figcaption>02 / Kelola pengingat dan form ambang jam operasi.</figcaption></figure>
+          <h3>Laporan harian</h3>
+          <p>Pemilihan periode dan format tersedia untuk Excel, PDF, CSV, dan TXT. Implementasi laporan memakai pembagian tanggal WIB dan pemotongan interval lintas tengah malam. Screenshot berikut memperlihatkan pilihan ekspor, bukan bukti pengujian unduhan pada backend live.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/export-options.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/export-options.png" alt="Dialog pemilihan periode dan format ekspor laporan mesin" loading="lazy" width="1440" height="1200" /></a><figcaption>03 / Pilihan ekspor laporan harian.</figcaption></figure>
+          <h3>Contoh hasil laporan Excel</h3>
+          <p>Laporan Mesin Demo menampilkan status beserta indikator warna, waktu dan tanggal mulai/selesai, serta durasi dalam detik dan format jam. Klik gambar untuk membaca tabel pada ukuran asli.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" alt="Laporan Excel Mesin Demo dengan status berwarna, waktu mulai dan selesai, serta durasi" loading="lazy" width="1892" height="748" /></a><figcaption>04 / Screenshot laporan Excel (.xlsx): Mesin Demo, 13 Oktober 2026.</figcaption></figure>
+          <h3>Akses email, OTP, dan PIN</h3>
+          <p>Source menyediakan alur login untuk email yang diberi akses, verifikasi OTP, dan PIN enam digit. Halaman masuk di bawah memakai alamat contoh; tidak ada email atau OTP sungguhan yang dikirim dalam pembuatan screenshot.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/login.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/login.png" alt="Halaman login Machine Monitoring dengan akun contoh" loading="lazy" width="1440" height="1200" /></a><figcaption>05 / Halaman login: akun contoh, bukan akun pengguna asli.</figcaption></figure>
+          <h3>Batas prototipe</h3>
+          <p>Integrasi fisik Kinco/M-IoT, satuan sensor, payload perangkat, serta kalibrasi threshold masih memerlukan verifikasi. Dokumentasi ini menunjukkan antarmuka dan fitur yang tersedia di source, bukan klaim sistem telah dipakai pada mesin produksi.</p>
+        </div>`,
+        docs_en: `<div class="markdown-content machine-case">
+          <p class="case-label">IN PROGRESS / MACHINE MONITORING</p>
+          <p>This project is still in development and is not yet complete.</p>
+          <h2>Machine status, history, and reminders in one place.</h2>
+          <p>This dashboard helps users inspect machine conditions, operating durations, and recent readings. The backend uses Node.js, Fastify, and PostgreSQL; the frontend uses Tailwind CSS and Chart.js.</p>
+          <blockquote>Interface screenshots were captured from the original frontend using a local fixture API and fictional data, with a SIMULASI PORTFOLIO label. The Excel report screenshot was supplied by the owner and shows a simulated demo machine. No operational database, OTP email, or physical machine was accessed while preparing this documentation.</blockquote>
+          <h3>Monitoring and reading history</h3>
+          <p>Summary cards distinguish RUNNING, IDLE, OFF, and NO_DATA. The chart summarizes duration per status, and the table shows timestamps, numeric values, and classifications. Values are not labeled as current or energy because device units remain unverified.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/status-history.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/status-history.png" alt="Machine status, daily summary, duration chart, and readings using simulated data" loading="lazy" width="1440" height="1200" /></a><figcaption>01 / Status and history (simulated data). Click to enlarge.</figcaption></figure>
+          <h3>Runtime and component reminders</h3>
+          <p>Users can set a message and running-hours threshold. Reminders count warming-up and loading-work time, excluding stopped and no-data periods. Component reminders and completion tracking are available; this is not a stock inventory system.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/reminders.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/reminders.png" alt="Reminder list and maintenance reminder form in the original frontend" loading="lazy" width="1440" height="1200" /></a><figcaption>02 / Reminder management and runtime threshold form.</figcaption></figure>
+          <h3>Daily reports</h3>
+          <p>The interface offers period selection and Excel, PDF, CSV, and TXT formats. Report code groups dates in Western Indonesian Time and splits intervals across midnight. The screenshot shows export options, not a live-backend download test.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/export-options.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/export-options.png" alt="Machine report export dialog with period and format controls" loading="lazy" width="1440" height="1200" /></a><figcaption>03 / Daily report export options.</figcaption></figure>
+          <h3>Example Excel report output</h3>
+          <p>The demo machine report includes color-coded statuses, start/end dates and times, and durations in seconds and time format. Click the screenshot to read the table at its original size.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/foto-laporan-xlxs.jpg" alt="Demo machine Excel report with color-coded statuses, start and end times, and durations" loading="lazy" width="1892" height="748" /></a><figcaption>04 / Excel report screenshot (.xlsx): demo machine, 13 October 2026.</figcaption></figure>
+          <h3>Email, OTP, and PIN access</h3>
+          <p>The source provides allowlisted-email login, OTP verification, and a six-digit PIN. The login screenshot uses an example address; no actual email or OTP was sent while preparing these screenshots.</p>
+          <figure class="case-figure"><a href="img/projek/machine-monitoring/login.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/machine-monitoring/login.png" alt="Machine Monitoring login page using an example account" loading="lazy" width="1440" height="1200" /></a><figcaption>05 / Login page: example account, not a real user account.</figcaption></figure>
+          <h3>Prototype limitations</h3>
+          <p>Physical Kinco/M-IoT integration, sensor units, device payloads, and threshold calibration still require verification. This case study presents the interface and source-code features, not a claim of deployment on production machinery.</p>
+        </div>`
+      },
+      cashflow_telegram: {
+        title: 'CashFlow: Notifikasi Transaksi Telegram',
+        title_en: 'CashFlow: Telegram Transaction Notifier',
+        image: 'img/projek/cashflow-telegram/output-chat-tele.jpg',
+        image_w: 876,
+        image_h: 460,
+        desc: 'Proyek client: bot notifikasi pembayaran QRIS masuk dan pencairan saldo GoPay Merchant ke Telegram, dengan penyimpanan persisten, pencegahan duplikat, dan penanganan kegagalan pengiriman.',
+        desc_en: 'A client project that sends incoming QRIS payment and GoPay Merchant payout notifications to Telegram, with persistent storage, duplicate prevention, and delivery failure handling.',
+        tech: ['Python', 'Node.js', 'SQLite', 'Telegram Bot API', 'Docker'],
+        source_note: 'Source code dan kredensial client tidak dipublikasikan. Screenshot Telegram ditampilkan sebagai dokumentasi hasil proyek.',
+        source_note_en: "Client source code and credentials are not published. The Telegram screenshot documents the project's output.",
+        docs: `<div class="markdown-content cashflow-case">
+          <p class="case-label">PROYEK CLIENT / OTOMASI / OKTOBER 2026</p>
+          <h2>Dari transaksi ke notifikasi.</h2>
+          <p>CashFlow membantu client memantau pembayaran QRIS masuk dan pencairan saldo melalui Telegram. Notifikasi menampilkan jenis transaksi, nominal, waktu WIB, status, dan referensi agar informasi lebih mudah dipantau dalam satu percakapan.</p>
+          <h3>Implementasi</h3>
+          <ul><li>Gateway Node.js sebagai penghubung sumber transaksi dan watcher Python untuk pemeriksaan berkala.</li><li>Normalisasi event, penyimpanan SQLite, dan antrean pengiriman persisten (outbox).</li><li>Deduplikasi berdasarkan identitas transaksi/event, bukan hanya kesamaan nominal.</li><li>Penanganan retry dan rate limit. Pengiriman dengan hasil tidak pasti ditahan untuk review, bukan langsung dikirim ulang.</li><li>Runner perintah Telegram terpisah dan konfigurasi deployment Docker Compose.</li></ul>
+          <h3>Hasil langsung di Telegram</h3>
+          <p>Screenshot asli di atas memperlihatkan notifikasi pembayaran QRIS masuk dan pencairan saldo di Telegram, lengkap dengan nominal, waktu transaksi WIB, status, dan referensi.</p>
+          <h3>Verifikasi dan batas cakupan</h3>
+          <p>Pada uji offline skenario normal dan kegagalan, menjalankan ulang masing-masing skenario menggunakan database yang sama menghasilkan nol pemanggilan sender tambahan. Bukti ini memeriksa deduplikasi di simulasi, bukan jaminan pengiriman exactly-once di jaringan nyata.</p>
+          <p>Integrasi yang ditampilkan berfokus pada pembayaran QRIS dan pencairan saldo. Refund dan transfer lain diuji sebagai skenario simulasi, bukan klaim fitur transaksi live.</p>
+        </div>`,
+        docs_en: `<div class="markdown-content cashflow-case">
+          <p class="case-label">CLIENT PROJECT / AUTOMATION / OCTOBER 2026</p>
+          <h2>From transactions to notifications.</h2>
+          <p>CashFlow helps a client monitor incoming QRIS payments and balance payouts through Telegram. Notifications include the transaction type, amount, time in Western Indonesian Time, status, and reference in one conversation.</p>
+          <h3>Implementation</h3>
+          <ul><li>A Node.js gateway connects the transaction source to a Python watcher that polls periodically.</li><li>Event normalization, SQLite persistence, and a persistent delivery outbox.</li><li>Deduplication based on transaction/event identities rather than amounts alone.</li><li>Retry and rate-limit handling. Ambiguous delivery outcomes are held for review instead of blindly retried.</li><li>A separate Telegram command runner and Docker Compose deployment configuration.</li></ul>
+          <h3>Actual Telegram output</h3>
+          <p>The original screenshot above shows incoming QRIS payment and balance payout notifications in Telegram, including amounts, transaction times in Western Indonesian Time, statuses, and references.</p>
+          <h3>Verification and scope</h3>
+          <p>In offline tests of normal and failure scenarios, replaying each scenario against its existing database produced zero additional sender calls. This checks simulated deduplication; it does not guarantee exactly-once delivery over a real network.</p>
+          <p>The integration presented here focuses on QRIS payments and balance payouts. Refunds and other transfers are tested as simulated scenarios, not claimed live features.</p>
+        </div>`
+      },
+      sudoku: {
+        title: 'Sudoku Terminal',
+        title_en: 'Terminal Sudoku',
+        image: 'img/projek/sudoku/Sudoku_Thumb.png',
+        image_w: 976,
+        image_h: 489,
+        desc: 'Program Sudoku berbasis terminal yang saya kerjakan untuk mata kuliah Dasar-Dasar Pemrograman. Fokusnya pada pengolahan papan, validasi langkah, dan beberapa tingkat kesulitan.',
+        desc_en: 'A terminal-based Sudoku program built for my Basic Programming course, focusing on board management, move validation, and selectable difficulty levels.',
+        tech: ['C', 'CLI', 'Git'],
+        github_readme: 'https://raw.githubusercontent.com/dzhax499/SudokuTUBESDDP/refs/heads/main/readme.md',
+        github_repo: 'https://github.com/dzhax499/SudokuTUBESDDP'
+      },
+      tetris: {
+        title: 'Tetris (C & Raylib)',
+        title_en: 'Tetris (C & Raylib)',
+        image: 'img/projek/tetris/image.png',
+        image_w: 1021,
+        image_h: 787,
+        desc: 'Implementasi Tetris dengan C dan Raylib: logika giliran, bentuk balok, grid permainan, deteksi tabrakan, penghapusan baris, dan tampilan 2D.',
+        desc_en: 'A Tetris implementation built with C and Raylib covering turn logic, pieces, the game grid, collision detection, line clearing, and 2D rendering.',
+        tech: ['C', 'Raylib', '2D Game'],
+        github_readme: 'https://raw.githubusercontent.com/dzhax499/TetrisGame-C4/main/README.md',
+        github_repo: 'https://github.com/dzhax499/TetrisGame-C4'
+      },
+      turnbase: {
+        title: 'Game Turn-Based Java',
+        title_en: 'Java Turn-Based Game',
+        image: 'img/projek/turnbase/image.png',
+        image_w: 1027,
+        image_h: 803,
+        desc: 'Game turn-based berbasis Java untuk mempraktikkan pengelolaan giliran, aturan permainan, dan pemisahan logika dari tampilan.',
+        desc_en: 'A Java turn-based game used to practice turn management, game rules, and separating logic from presentation.',
+        tech: ['Java', 'Maven', 'OOP'],
+        github_readme: 'https://raw.githubusercontent.com/dzhax499/TurnBaseGameJava/refs/heads/main/README.md',
+        github_repo: 'https://github.com/dzhax499/TurnBaseGameJava'
+      },
+      sidora: {
+        title: 'SiDoRa: Sistem Dokumen Dosen',
+        title_en: 'SiDoRa: Lecturer Document System',
+        image: 'img/projek/web-manajemen-dosen/sidora-web-manajemen.png',
+        image_w: 1536,
+        image_h: 1024,
+        desc: 'SiDoRa membantu dosen dan Tata Usaha mengunggah, mengelola, dan memantau dokumen administrasi dalam satu tempat.',
+        desc_en: 'SiDoRa helps lecturers and administrative staff upload, manage, and track academic documents in one place.',
+        tech: ['Web App', 'Document Management'],
+        github_readme: 'https://raw.githubusercontent.com/C1-Proyek3-Apk-Manajemen-Adm-Dosen/devOps/refs/heads/main/README.md',
+        github_repo: 'https://github.com/dzhax499/manajemen-dok-dosen/tree/develop'
+      },
+      bloxantara: {
+        title: 'Bloxantara Defense',
+        title_en: 'Bloxantara Defense',
+        image: 'img/projek/bloxantara/thumbnail.png',
+        image_w: 1536,
+        image_h: 1024,
+        desc: 'Game tower defense di Roblox. Pemain menempatkan unit pertahanan, mengatur sumber daya, dan menghadapi gelombang musuh yang terus meningkat.',
+        desc_en: 'A Roblox tower defense game where players place defensive units, manage resources, and face escalating enemy waves.',
+        tech: ['Roblox Studio', 'Lua', 'Game Dev'],
+        github_repo: 'https://www.roblox.com/games/73622901744147/Bloxantara-Defense',
+        repo_label_id: 'Mainkan di Roblox',
+        repo_label_en: 'Play on Roblox',
+        docs: `<div class="markdown-content"><p>Mainkan gamenya langsung di Roblox melalui halaman resmi <a href="https://www.roblox.com/games/73622901744147/Bloxantara-Defense" target="_blank" rel="noopener noreferrer">Bloxantara Defense</a>.</p><h3>Video Gameplay</h3><div class="video-frame"><iframe src="https://www.youtube.com/embed/8E8EyRw6Uqs" title="Video gameplay Bloxantara Defense" width="1280" height="720" allowfullscreen loading="lazy"></iframe></div></div>`,
+        docs_en: `<div class="markdown-content"><p>Play the game directly on Roblox via the official <a href="https://www.roblox.com/games/73622901744147/Bloxantara-Defense" target="_blank" rel="noopener noreferrer">Bloxantara Defense</a> page.</p><h3>Gameplay Video</h3><div class="video-frame"><iframe src="https://www.youtube.com/embed/8E8EyRw6Uqs" title="Bloxantara Defense gameplay video" width="1280" height="720" allowfullscreen loading="lazy"></iframe></div></div>`
+      },
+      ocr_wa: {
+        title: 'Otomasi Donasi WhatsApp OCR',
+        title_en: 'WhatsApp OCR Donation Automation',
+        image: 'img/projek/ocr-wa/5.jpg',
+        image_w: 1080,
+        image_h: 2400,
+        desc: 'Otomasi pembacaan bukti transfer WhatsApp dengan PaddleOCR, pilihan program donasi, pengecekan duplikat, dan pencatatan data sambil menunggu konfirmasi mutasi bank.',
+        desc_en: 'WhatsApp receipt automation with PaddleOCR, donation program selection, duplicate checks, and donation records pending bank transaction confirmation.',
+        tech: ['n8n', 'Python', 'FastAPI', 'PaddleOCR', 'WAHA', 'Supabase', 'Docker'],
+        source_note: 'Source code dan kredensial client tidak dipublikasikan. Screenshot WhatsApp ditampilkan sebagai dokumentasi hasil proyek.',
+        source_note_en: "Client source code and credentials are not published. The WhatsApp screenshots document the project's output.",
+        docs: `<div class="markdown-content ocr-case">
+          <p class="case-label">OCR / OTOMASI WHATSAPP / MARET 2026</p>
+          <h2>Dari bukti transfer ke pencatatan donasi.</h2>
+          <p>Sistem membaca gambar bukti transfer dari WhatsApp, mengekstrak data dengan PaddleOCR, lalu membantu pengguna melengkapi program donasi, nama, dan kode relawan melalui percakapan otomatis. n8n mengatur alur chat melalui WAHA, sementara layanan Python/FastAPI menangani OCR, validasi, dan penyimpanan di Supabase.</p>
+          <h3>Hasil percakapan WhatsApp asli</h3>
+          <p>Lima screenshot berikut adalah potongan scroll dari dua percakapan terpisah. Gambar ditampilkan utuh; klik untuk membuka ukuran aslinya.</p>
+          <h3>Alur A: Pemilihan program dan pencatatan</h3>
+          <p>Urutan file 3 ke 4 ke 5: kirim bukti, pilih program, isi kode relawan, lalu terima nomor order. Pesan terakhir menyatakan <strong>menunggu konfirmasi mutasi bank</strong>, bukan konfirmasi dana berhasil diterima.</p>
+          <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/3.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 3"><img src="img/projek/ocr-wa/3.jpg" alt="01 / Bukti transfer diterima, validasi dimulai, dan bot menawarkan pilihan program infak." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / Bukti transfer diterima, validasi dimulai, dan bot menawarkan pilihan program infak.</figcaption></figure>
+          <figure class="chat-shot"><a href="img/projek/ocr-wa/4.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 4"><img src="img/projek/ocr-wa/4.jpg" alt="02 / Daftar program dilanjutkan; pengguna memilih program dengan membalas angka." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / Daftar program dilanjutkan; pengguna memilih program dengan membalas angka.</figcaption></figure>
+          <figure class="chat-shot"><a href="img/projek/ocr-wa/5.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 5"><img src="img/projek/ocr-wa/5.jpg" alt="03 / Kode relawan diisi. Donasi tercatat dengan Order ID dan menunggu konfirmasi mutasi bank." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>03 / Kode relawan diisi. Donasi tercatat dengan Order ID dan menunggu konfirmasi mutasi bank.</figcaption></figure></div>
+          <h3>Alur B: Penanganan donasi duplikat</h3>
+          <p>Urutan file 1 ke 2: program dan nama diberikan melalui caption, kode relawan dilengkapi, lalu bot memberi tahu bahwa donasi sudah tercatat.</p>
+          <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 1"><img src="img/projek/ocr-wa/1.jpg" alt="01 / Caption mencantumkan program dan nama; bot meminta kode NIA relawan." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / Caption mencantumkan program dan nama; bot meminta kode NIA relawan.</figcaption></figure>
+          <figure class="chat-shot"><a href="img/projek/ocr-wa/2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Perbesar screenshot WhatsApp 2"><img src="img/projek/ocr-wa/2.jpg" alt="02 / Bot mendeteksi donasi yang sudah tercatat dan menampilkan nomor order sebelumnya." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / Bot mendeteksi donasi yang sudah tercatat dan menampilkan nomor order sebelumnya.</figcaption></figure></div>
+          <h3>Bagian yang diimplementasikan</h3>
+          <ul><li>Ekstraksi teks bukti transfer dengan PaddleOCR dan pemrosesan gambar dengan OpenCV.</li><li>Parsing caption untuk nama dan jenis donasi, validasi data, serta jalur review manual saat diperlukan.</li><li>Menu program donasi dan pengumpulan kode relawan dalam alur percakapan n8n.</li><li>Pencatatan donasi dan pemeriksaan duplikat di Supabase.</li><li>Jalur pencocokan mutasi bank melalui Moota serta integrasi API platform donasi di source proyek.</li><li>Orkestrasi layanan WAHA, n8n, dan OCR API menggunakan Docker Compose.</li></ul>
+          <h3>Workflow otomasi</h3>
+          <figure class="case-figure"><a href="img/projek/ocr-wa/full-workflow.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/ocr-wa/full-workflow.png" alt="Workflow n8n untuk pemrosesan bukti transfer dan percakapan WhatsApp" loading="lazy" width="1280" height="705" /></a><figcaption>Workflow proyek. Klik untuk melihat detail node pada ukuran asli.</figcaption></figure>
+          <h3>Catatan hasil</h3>
+          <p>Screenshot menunjukkan alur input, pemilihan program, status menunggu konfirmasi, dan respons duplikat. Fitur integrasi dirangkum dari source dan dokumentasi lokal; pemeriksaan portofolio ini tidak menjalankan layanan live, mengakses database, atau mengirim pesan WhatsApp.</p>
+        </div>`,
+        docs_en: `<div class="markdown-content ocr-case">
+          <p class="case-label">OCR / WHATSAPP AUTOMATION / MARCH 2026</p>
+          <h2>From transfer receipts to donation records.</h2>
+          <p>The system reads receipt images sent through WhatsApp, extracts data with PaddleOCR, and helps users complete their donation program, name, and volunteer code through an automated conversation. n8n manages chat flow through WAHA, while a Python/FastAPI service handles OCR, validation, and Supabase persistence.</p>
+          <h3>Original WhatsApp conversations</h3>
+          <p>These five screenshots are scroll captures from two separate conversations. Images are shown uncropped; click to open the originals.</p>
+          <h3>Flow A: Program selection and recording</h3>
+          <p>Files 3 to 4 to 5: submit a receipt, choose a program, enter a volunteer code, and receive an order reference. The final message states <strong>awaiting bank transaction confirmation</strong>, not that funds have been confirmed received.</p>
+          <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/3.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 3"><img src="img/projek/ocr-wa/3.jpg" alt="01 / The receipt is received, validation starts, and the bot offers donation programs." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / The receipt is received, validation starts, and the bot offers donation programs.</figcaption></figure>
+          <figure class="chat-shot"><a href="img/projek/ocr-wa/4.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 4"><img src="img/projek/ocr-wa/4.jpg" alt="02 / The program list continues; the user selects a program by replying with its number." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / The program list continues; the user selects a program by replying with its number.</figcaption></figure>
+          <figure class="chat-shot"><a href="img/projek/ocr-wa/5.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 5"><img src="img/projek/ocr-wa/5.jpg" alt="03 / The volunteer code is entered. A donation order is recorded, pending bank confirmation." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>03 / The volunteer code is entered. A donation order is recorded, pending bank confirmation.</figcaption></figure></div>
+          <h3>Flow B: Duplicate donation handling</h3>
+          <p>Files 1 to 2: the caption supplies the program and name, the volunteer code is entered, and the bot reports that the donation was already recorded.</p>
+          <div class="chat-gallery"><figure class="chat-shot"><a href="img/projek/ocr-wa/1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 1"><img src="img/projek/ocr-wa/1.jpg" alt="01 / The caption includes the program and donor name; the bot asks for a volunteer code." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>01 / The caption includes the program and donor name; the bot asks for a volunteer code.</figcaption></figure>
+          <figure class="chat-shot"><a href="img/projek/ocr-wa/2.jpg" target="_blank" rel="noopener noreferrer" aria-label="Enlarge WhatsApp screenshot 2"><img src="img/projek/ocr-wa/2.jpg" alt="02 / The bot detects an existing donation and returns the previous order reference." loading="lazy" decoding="async" width="922" height="2048" /></a><figcaption>02 / The bot detects an existing donation and returns the previous order reference.</figcaption></figure></div>
+          <h3>Implemented components</h3>
+          <ul><li>Receipt text extraction with PaddleOCR and image processing with OpenCV.</li><li>Caption parsing for names and donation types, data validation, and manual-review paths where needed.</li><li>Donation program selection and volunteer code collection in the n8n conversation flow.</li><li>Donation persistence and duplicate checks in Supabase.</li><li>Moota bank-transaction matching and donation-platform API integration paths in the project source.</li><li>Docker Compose orchestration for WAHA, n8n, and the OCR API.</li></ul>
+          <h3>Automation workflow</h3>
+          <figure class="case-figure"><a href="img/projek/ocr-wa/full-workflow.png" target="_blank" rel="noopener noreferrer"><img src="img/projek/ocr-wa/full-workflow.png" alt="n8n workflow for receipt processing and WhatsApp conversations" loading="lazy" width="1280" height="705" /></a><figcaption>Project workflow. Click to inspect the nodes at original size.</figcaption></figure>
+          <h3>Evidence notes</h3>
+          <p>The screenshots show input handling, program selection, pending confirmation, and duplicate responses. Integration features are summarized from local source code and documentation; this portfolio review did not run live services, access databases, or send WhatsApp messages.</p>
+        </div>`
       }
+    };
 
-      function populate() {
-        const params = new URLSearchParams(location.search);
-        const id = params.get('id');
-        const data = PROJECTS[id];
-        const img = document.getElementById('pd-image');
-        const title = document.getElementById('pd-title');
-        const desc = document.getElementById('pd-desc');
-        const tech = document.getElementById('pd-tech');
-        const docs = document.getElementById('pd-doc-content');
-        const sourceBtn = document.getElementById('pd-source-btn');
-        const sourceNote = document.getElementById('pd-source-note');
-        sourceNote.hidden = true;
-        sourceNote.textContent = '';
-        const readmeInfo = document.getElementById('pd-readme-info');
+    function fallbackImage(imgEl) {
+      imgEl.src = 'img/project-placeholder.svg';
+    }
 
-        const currentLang = document.documentElement.lang === 'en' ? 'en' : 'id';
-        if (!data) {
-          title.textContent = currentLang === 'id' ? 'Projek tidak ditemukan' : 'Project not found';
-          desc.textContent = currentLang === 'id' ? 'Projek yang diminta belum ada.' : 'The requested project does not exist yet.';
-          sourceBtn.style.display = 'none';
-          fallbackImage(img);
-          return;
-        }
+    function loadReadme(url, repoUrl, docsContainer, lang) {
+      docsContainer.innerHTML = '';
+      const loadingBox = document.createElement('div');
+      loadingBox.className = 'doc-state';
+      const loadingStrong = document.createElement('strong');
+      loadingStrong.textContent = lang === 'en' ? 'Loading README from GitHub...' : 'Memuat berkas README dari GitHub...';
+      loadingBox.appendChild(loadingStrong);
+      docsContainer.appendChild(loadingBox);
 
-        title.textContent = currentLang === 'id' ? data.title : (data.title_en || data.title);
-        document.title = title.textContent + ' — Dzakir Tsabit';
-        img.alt = title.textContent;
-        desc.textContent = currentLang === 'id' ? data.desc : (data.desc_en || data.desc);
-        img.src = data.image || '';
-        img.onerror = () => fallbackImage(img);
-
-        if (data.github_repo) {
-          sourceBtn.href = data.github_repo;
-          sourceBtn.style.display = 'inline-block';
-        } else {
-          sourceBtn.style.display = 'none';
-          if (data.source_note) {
-            sourceNote.textContent = currentLang === 'en' ? (data.source_note_en || data.source_note) : data.source_note;
-            sourceNote.hidden = false;
+      fetch(url)
+        .then(res => {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.text();
+        })
+        .then(text => {
+          const cleanText = text.replace(/\u2014/g, ': ');
+          if (window.marked && typeof window.marked.parse === 'function') {
+            docsContainer.innerHTML = '<div class="markdown-content">' + window.marked.parse(cleanText) + '</div>';
+          } else {
+            const pre = document.createElement('pre');
+            pre.textContent = cleanText;
+            docsContainer.replaceChildren(pre);
           }
-        }
-
-        tech.innerHTML = '';
-        (data.tech || []).forEach(t => {
-          const s = document.createElement('span');
-          s.className = 'tech-tag';
-          s.textContent = t;
-          tech.appendChild(s);
+        })
+        .catch(() => {
+          const errBox = document.createElement('div');
+          errBox.className = 'doc-state';
+          const errTitle = document.createElement('strong');
+          errTitle.textContent = lang === 'en'
+            ? 'Could not load README from GitHub.'
+            : 'Gagal memuat berkas README dari GitHub.';
+          const errDesc = document.createElement('p');
+          errDesc.textContent = lang === 'en'
+            ? 'Check your network connection, retry loading, or open the repository directly.'
+            : 'Periksa koneksi internet Anda, coba muat ulang, atau buka repositori secara langsung.';
+          const retryBtn = document.createElement('button');
+          retryBtn.type = 'button';
+          retryBtn.className = 'button button-outline';
+          retryBtn.textContent = lang === 'en' ? 'Retry loading README' : 'Muat ulang README';
+          retryBtn.addEventListener('click', () => loadReadme(url, repoUrl, docsContainer, lang));
+          errBox.append(errTitle, errDesc, retryBtn);
+          if (repoUrl) {
+            const repoLink = document.createElement('a');
+            repoLink.className = 'project-detail-link';
+            repoLink.href = repoUrl;
+            repoLink.target = '_blank';
+            repoLink.rel = 'noopener noreferrer';
+            repoLink.textContent = lang === 'en' ? 'Open repository on GitHub' : 'Buka repositori di GitHub';
+            errBox.appendChild(repoLink);
+          }
+          docsContainer.replaceChildren(errBox);
         });
+    }
 
-        if (data.github_readme || data.raw_markdown) {
-          readmeInfo.style.display = 'block';
-        } else {
-          readmeInfo.style.display = 'none';
-        }
+    function populate() {
+      const params = new URLSearchParams(location.search);
+      const id = params.get('id');
+      const data = PROJECTS[id];
+      const emptyBox = document.getElementById('pd-empty');
+      const metaBox = document.getElementById('pd-meta');
+      const img = document.getElementById('pd-image');
+      const title = document.getElementById('pd-title');
+      const desc = document.getElementById('pd-desc');
+      const tech = document.getElementById('pd-tech');
+      const docs = document.getElementById('pd-doc-content');
+      const sourceBtn = document.getElementById('pd-source-btn');
+      const sourceLabel = document.getElementById('pd-source-label');
+      const sourceNote = document.getElementById('pd-source-note');
+      const readmeInfo = document.getElementById('pd-readme-info');
+      const currentLang = document.documentElement.lang === 'en' ? 'en' : 'id';
 
-        docs.innerHTML = (currentLang === 'en' ? (data.docs_en || data.docs) : data.docs) || '<p>No documentation yet.</p>';
+      if (!data) {
+        metaBox.hidden = true;
+        emptyBox.hidden = false;
+        document.getElementById('pd-empty-title').textContent = currentLang === 'en'
+          ? 'Project not found'
+          : 'Projek tidak ditemukan';
+        document.getElementById('pd-empty-desc').textContent = currentLang === 'en'
+          ? 'The requested project ID does not exist. Return to the project list to select an available case study.'
+          : 'ID projek yang diminta tidak terdaftar. Kembali ke daftar projek untuk memilih dokumentasi yang tersedia.';
+        document.title = (currentLang === 'en' ? 'Project not found' : 'Projek tidak ditemukan') + ': Dzakir Tsabit';
+        return;
+      }
 
-        if (data.github_readme) {
-          fetch(data.github_readme)
-            .then(res => {
-              if (!res.ok) throw new Error('Network response was not ok');
-              return res.text();
-            })
-            .then(text => {
-              // Parse markdown correctly using marked.js
-              const html = marked.parse(text);
-              docs.innerHTML = '<div class="markdown-content">' + html + '</div>';
-            })
-            .catch(err => {
-              docs.innerHTML = '<p>Dokumentasi README belum tersedia atau repositori private.</p>';
-            });
-        } else if (data.raw_markdown) {
-          const html = marked.parse(data.raw_markdown);
-          docs.innerHTML = '<div class="markdown-content">' + html + '</div>';
+      emptyBox.hidden = true;
+      metaBox.hidden = false;
+
+      const resolvedTitle = currentLang === 'id' ? data.title : (data.title_en || data.title);
+      title.textContent = resolvedTitle;
+      document.title = resolvedTitle + ': Dzakir Tsabit';
+      img.alt = resolvedTitle;
+      img.src = data.image || 'img/project-placeholder.svg';
+      if (data.image_w && data.image_h) {
+        img.setAttribute('width', String(data.image_w));
+        img.setAttribute('height', String(data.image_h));
+      }
+      img.onerror = () => fallbackImage(img);
+
+      desc.textContent = currentLang === 'id' ? data.desc : (data.desc_en || data.desc);
+
+      sourceNote.hidden = true;
+      sourceNote.textContent = '';
+      if (data.github_repo) {
+        sourceBtn.href = data.github_repo;
+        sourceBtn.hidden = false;
+        sourceLabel.textContent = currentLang === 'en'
+          ? (data.repo_label_en || 'View Source Code')
+          : (data.repo_label_id || 'Lihat Source Code');
+      } else {
+        sourceBtn.hidden = true;
+        if (data.source_note) {
+          sourceNote.textContent = currentLang === 'en' ? (data.source_note_en || data.source_note) : data.source_note;
+          sourceNote.hidden = false;
         }
       }
 
-      populate();
+      tech.replaceChildren(
+        ...(data.tech || []).map(item => {
+          const span = document.createElement('span');
+          span.className = 'tech-tag';
+          span.textContent = item;
+          return span;
+        })
+      );
 
-      document.addEventListener('langChanged', (e) => {
-        populate();
-      });
-    </script>
-    <script src="script.js"></script>
-  </body>
+      readmeInfo.hidden = !data.github_readme;
+
+      if (data.github_readme) {
+        loadReadme(data.github_readme, data.github_repo, docs, currentLang);
+      } else {
+        docs.innerHTML = (currentLang === 'en' ? (data.docs_en || data.docs) : data.docs) || '';
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', populate);
+    } else {
+      populate();
+    }
+
+    document.addEventListener('langChanged', populate);
+  </script>
+</body>
 </html>
